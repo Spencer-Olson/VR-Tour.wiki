@@ -1,0 +1,1 @@
+VR Walkthrough of the maker space. Includes a detailed description of each main feature of the maker space, and physical representations of each item. Furthermore, the walkthrough allows patrons to move around virtually to interact with each item.
